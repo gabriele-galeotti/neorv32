@@ -36,7 +36,7 @@ targeting various FPGA boards and toolchains to get started.
 [FreeRTOS](https://github.com/stnolting/neorv32-freertos) operating system support.
 * :penguin: Capable of [running nommu-Linux](https://github.com/14sea/see_neorv32_run_linux).
 * :building_construction: [LiteX](https://github.com/enjoy-digital/litex/wiki/CPUs#risc-v---neorv32) SoC builder integration.
-* :gear: [MicroPython](https://github.com/stnolting/neorv32-micropython) port, [Ada](https://github.com/GNAT-Academic-Program/neorv32-hal) support, and
+* :gear: [MicroPython](https://github.com/stnolting/neorv32-micropython) port, [Ada](https://github.com/GNAT-Academic-Program/neorv32-hal) support, [SweetAda](https://github.com/gabriele-galeotti/SweetAda) support, and
 [Rust](https://crates.io/crates/embassy-neorv32) integration via Embassy framework.
 * :desktop_computer: Pre-configured [Eclipse project](https://stnolting.github.io/neorv32/ug/#_eclipse_ide).
 * :label: The project's change log is available in [CHANGELOG.md](https://github.com/stnolting/neorv32/blob/main/CHANGELOG.md).
